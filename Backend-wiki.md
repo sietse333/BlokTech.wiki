@@ -5,8 +5,20 @@ Ik begonnen met het installeren van nmp. Daar had ik eerst wat problemen mee maa
 Eerst ging ik een package.json file aanmaken. Ik had hier een handige pagina voor gevonden. Door "npm init" in de terminal in te voeren krijg je een handig menu om zon file aan te maken. Met wat trial and error is dit gelukt. Verder heb ik een package gedownload van npm. Ik heb Camelcase als een dependencies ingesteld. Verder heb ik ook nog nodemon als een devDependencies ingesteld. Als laatste heb ik een run script gemaakt die een stukje tekst laat zien in de terminal.
 
 **Ask yourself upon completion**
+-How does require work under the hood?
+Met de require method kan je local javascript modules in node laden.
+
+-What's the difference between dependencies and devDependencies?
+dependencies zijn modules die required zijn tijdens run time en devDependencies zijn alleen required tijdens development.
+
+-What are the differences between global and local dependencies?
+
+
+-What tasks can you run with npm run scripts?
 
 
 
 **Gebruikte bronnen**
 Create a package.json File. (z.d.). heynode.com. Geraadpleegd op 5 februari 2021, van https://heynode.com/tutorial/create-packagejson-file/
+What is this Javascript “require”? (z.d.). Stack Overflow. Geraadpleegd op 5 februari 2021, van https://stackoverflow.com/questions/9901082/what-is-this-javascript-require#:%7E:text=The%20require()%20method%20is,use%20the%20require()%20method.
+npm global or local packages. (z.d.). flaviocopes. Geraadpleegd op 5 februari 2021, van https://flaviocopes.com/npm-packages-local-global/
