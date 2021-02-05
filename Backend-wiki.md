@@ -6,17 +6,20 @@ Eerst ging ik een package.json file aanmaken. Ik had hier een handige pagina voo
 
 **Ask yourself upon completion**
 -How does require work under the hood?
+
 Met de require method kan je local javascript modules in node laden.
 
 -What's the difference between dependencies and devDependencies?
+
 dependencies zijn modules die required zijn tijdens run time en devDependencies zijn alleen required tijdens development.
 
 -What are the differences between global and local dependencies?
+Local wordt geinstalleerd waar jij je npm hebt bij node modules. En global wordt in je systeem gezet en kan vanaf overal gebruikt worden.
 
 
 -What tasks can you run with npm run scripts?
 
-
+Je kan scripts maken en dat in een package.json linken met een naam. Die kan je in npm aanroepen en die script vervolgens runnen.
 
 **Gebruikte bronnen**
 Create a package.json File. (z.d.). heynode.com. Geraadpleegd op 5 februari 2021, van https://heynode.com/tutorial/create-packagejson-file/
