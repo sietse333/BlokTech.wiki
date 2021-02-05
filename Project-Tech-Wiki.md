@@ -33,3 +33,7 @@ Een systeem die bijhoud hoeveel likes en dislikes iedereen heeft.
 
 Een systeem die toont hoeveel likes en dislikes mensen hebben.
 
+**Wireframe**
+![wireframe](https://github.com/sietse333/BlokTech/blob/main/Images/wireframe.png)
+
+
