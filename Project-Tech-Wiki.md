@@ -37,4 +37,5 @@ Een systeem die toont hoeveel likes en dislikes mensen hebben.
 
 ![wireframe](https://github.com/sietse333/BlokTech/blob/main/Images/wireframe.png)
 
-
+# Week 2
+Deze week hebben we in de les wat geleerd over readme`s maken. Dit heb ik ook proberen toe te passen op mijn readme. Vervolgens ben ik heel lang bezig geweest om mijn github werkend te krijgen. Ik kreeg nonstop errors al wou ik iets gaan pushen. Ik ben vervolgens met Danny even in de call gegaan en wij hebben dit vervolgens verholpen. Vervolgens werkte mijn css niet al wou ik het live doen op mijn servertje. Na een tijdje kloten hiermee heeft Tim hier een oplossing op gevonden. Deze week was even zwaar kloten maar nu mijn git goed werkt en mijn server werkt ziet het er allemaal goed uit. Ik heb helaas niet al te veel aan de website nog kunnen doen maar dat komt zeker wel goed.
