@@ -24,4 +24,9 @@ Je kan scripts maken en dat in een package.json linken met een naam. Die kan je 
 **Gebruikte bronnen**
 Create a package.json File. (z.d.). heynode.com. Geraadpleegd op 5 februari 2021, van https://heynode.com/tutorial/create-packagejson-file/
 What is this Javascript “require”? (z.d.). Stack Overflow. Geraadpleegd op 5 februari 2021, van https://stackoverflow.com/questions/9901082/what-is-this-javascript-require#:%7E:text=The%20require()%20method%20is,use%20the%20require()%20method.
-npm global or local packages. (z.d.). flaviocopes. Geraadpleegd op 5 februari 2021, van https://flaviocopes.com/npm-packages-local-global/
+npm global or local packages. (z.d.). flaviocopes. Geraadpleegd op 5 februari 2021, van https://flaviocopes.com/npm-packages-local-global
+
+
+# Week 2
+
+Deze week heb ik een template engine geïnstalleerd op mij website. De template installeren liep mij best goed af maar ik liep vast bij de css werkend krijgen. Na een lange tijd dit te proberen was tim op de oplossing gekomen. Verder is het mij nog best goed afgelopen.
