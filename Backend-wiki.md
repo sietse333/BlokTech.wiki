@@ -30,3 +30,7 @@ npm global or local packages. (z.d.). flaviocopes. Geraadpleegd op 5 februari 20
 # Week 2
 
 Deze week heb ik een template engine geïnstalleerd op mij website. De template installeren liep mij best goed af maar ik liep vast bij de css werkend krijgen. Na een lange tijd dit te proberen was tim op de oplossing gekomen. Verder is het mij nog best goed afgelopen.
+
+# Week 3
+
+Deze week was het tijd om een database connectie te maken. Hier liep ik wel een tijdje goed vast maar na veel trial and error is de connectie gemaakt. Dit is zeker ook doormiddel van een docentenuurtje die Fabian, Tim en ik bijgewoond hebben. Hier kregen wij heel veel informatie over hoe dit gedaan moet worden. Uiteindelijk had ik paar keer het probleem dat ik bijvoorbeeld een "require" miste. 
