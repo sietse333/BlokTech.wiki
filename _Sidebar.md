@@ -1,5 +1,5 @@
 ## Concept
-* [Ideas & Concept](https://github.com/cmda-bt/pt-course-20-21/wiki/concept)
+* [Ideas & Concept](https://github.com/sietse333/BlokTech/wiki/Ideas-&-Concepts)
 * [Job Stories](https://github.com/cmda-bt/pt-course-20-21/wiki/story)
 * [Requirements](https://github.com/cmda-bt/pt-course-20-21/wiki/requirements)
 * [Interface](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
