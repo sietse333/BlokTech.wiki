@@ -1,1 +1,2 @@
-## Wat wil ik gaan maken
+## Mijn concept
+Ik ga een website maken waar mensen 
