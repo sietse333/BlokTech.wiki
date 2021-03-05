@@ -3,16 +3,23 @@ Toen ik net begon met bash gebruiken had ik een probleem dat mijn bash direct in
 ## veel gebrikte CLI commands 
 
 **CD** Naar andere map brengen
+
 **LS** Laat alles in de map zien
+
 **TOUCH** Maakt nieuwe file aan
+
 **MKDIR** Maakt nieuwe map aan
+
 **PWD** Laat zien waar je nu zit
+
 **RM** Verwijderd geselecteerd bestand
 
 ## Git commands
 
 **git add.** Collect al je bestanden
+
 **git commit -m"een bericht"** Zet ze klaar om te sturen
+
 **git push** verstuurd je bestanden naar github
 
 
