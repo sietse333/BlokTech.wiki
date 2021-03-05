@@ -11,7 +11,7 @@ Om ervoor te zorgen dat je netjes code schrijft en niet domme fouten maakt heb i
 -Zoveel mogelijk gebruik maken van EM
 -Fallback properties voor oude browsers
 
-##JAVASCRIPT
+## JAVASCRIPT
 -Schrijven in single quotes niet dubbel quotes
 -Alleen const of var gebruiken niet beide
 -Kleine letters declerations
