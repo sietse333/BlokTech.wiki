@@ -4,6 +4,7 @@
 * [Requirements](https://github.com/sietse333/BlokTech/wiki/Requirements)
 * [Interface](https://github.com/sietse333/BlokTech/wiki/Interface)
 * [Design & Styling](https://github.com/sietse333/BlokTech/wiki/Design-&-Styling)
+* [Codeplan](https://github.com/sietse333/BlokTech/wiki/Code-plan)
 
 ## Configuration
 * [Version Control](https://github.com/sietse333/BlokTech/wiki/Version-Control)
