@@ -1,3 +1,4 @@
+
 ## Handlebars
 Handlebars heeft wat mindere editor support. Je kan bijvoorbeeld mindersnel dingen zoals auto-complete,syntax highlighting of error checking hebben. De syntax is er heel simpel en leesbaar. 
 
