@@ -18,3 +18,7 @@ De derde laag is JavaScript. Javascript zorgt ervoor dat functionaliteiten werke
 ## Hoisting
 
 ## Closure
+
+
+## Bronnen
+https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
