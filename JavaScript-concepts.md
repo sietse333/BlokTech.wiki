@@ -12,6 +12,9 @@ De derde laag is JavaScript. Javascript zorgt ervoor dat functionaliteiten werke
 
 
 ## Context
+Al praat je over context heb je vooral over de function 'This'. Deze function werkt wat anders dan de meeste in JavaScript. In de meeste gevallen word de waarde van 'this' bepaald door hoe de functie heet. 
+
+
 
 ## Scope
 
@@ -22,3 +25,5 @@ De derde laag is JavaScript. Javascript zorgt ervoor dat functionaliteiten werke
 
 ## Bronnen
 https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
