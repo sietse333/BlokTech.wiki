@@ -2,17 +2,25 @@ Om ervoor te zorgen dat je netjes code schrijft en niet domme fouten maakt heb i
 
 ## HTML
 -Semantisch coderen en divs alleen gebruiken vormgeving
+
 -Duidelijke benaming voor classes etc om het begrijpelijker te maken
 
 ## CSS
 -Dezelfde color codes gebruiken
+
 -Spaties neerzetten na :
+
 -Code zoveel mogelijk in volgorde zetten van header naar footer
+
 -Zoveel mogelijk gebruik maken van EM
+
 -Fallback properties voor oude browsers
 
 ## JAVASCRIPT
 -Schrijven in single quotes niet dubbel quotes
+
 -Alleen const of var gebruiken niet beide
+
 -Kleine letters declerations
+
 -Of overal ; aan het einde of nergens
