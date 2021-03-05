@@ -1,1 +1,1 @@
-s
+Voor templating engines heb ik even wat research gedaan. 
