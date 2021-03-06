@@ -39,3 +39,4 @@ En wanneer je deze code zal runnen krijg je als antwoord 'ding'. Aangezien in de
 https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
 https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
+https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/
