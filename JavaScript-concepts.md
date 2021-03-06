@@ -31,9 +31,7 @@ En wanneer je deze code zal runnen krijg je als antwoord 'ding'. Aangezien in de
 ## Scope
 Scope heeft alles te maken met het zien van variabelen. In JavaScript gebeurd scope wanneer je functions gebruikt. Wanneer je bijvoorbeeld een const aanmaakt in een functie zal die const alleen zichtbaar zijn voor die functie en niet daar buiten. Maar wanneer je een functie in een functie hebt kunnen die de const wel zien en dit heet een Inscope. Functions kunnen variabelen zien die zijn gedeclared buiten hun en ze kunnen variabelen zien die zijn gedeclared in hun. Maar nooit degene die zijn gedeclared in andere functies. 
 
-`
-// Code buiten de function kan yoMan niet gebruiken
-
+`// Code buiten de function kan yoMan niet gebruiken
 function testFunctie() {
   var yoMan = "yo";
 
