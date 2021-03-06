@@ -15,7 +15,7 @@ De derde laag is JavaScript. Javascript zorgt ervoor dat functionaliteiten werke
 
 Context is gerelateerd aan objecten. Het verwijst naar het object waartoe een functie behoort. Wanneer je in javascript "This" gebruikt, verwijst het naar het object waartoe de functie behoort. Deze functie werkt daarom wat anders dan de meeste in JavaScript.
  
-Als je bijvoorbeeld binnen een functie zegt: "this.wheeltype", verwijs je naar de eigenschap "wheeltype", die behoort tot het object waartoe die functie behoort. Als het object "rim" een methode heeft die "bar" wordt genoemdw en het JavaScript-trefwoord "dit" wordt gebruikt in "bar", verwijst het naar "rim". Als de functie "bar" is uitgevoerd in het globale bereik, verwijst "This" naar het windowobject
+Als je bijvoorbeeld binnen een functie zegt: "this.wheeltype", verwijs je naar de eigenschap "wheeltype", die behoort tot het object waartoe die functie behoort. Als het object "rim" een methode heeft die "bar" wordt genoemd en het vervolgens "This" wordt gebruikt in "bar", verwijst het naar "rim". Als de functie "bar" is uitgevoerd in het globale bereik, verwijst "This" naar het windowobject. Aangezien het windowobject het startpunt is van alle code.
 
 `const ding = {`
   `naam = 'ding',`
