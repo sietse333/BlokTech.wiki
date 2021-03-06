@@ -67,9 +67,23 @@ en als antwoord krijg je dan hallo. Maar dit hoort niet te werken want de variab
 
 Als antwoord krijg je nu hallo ook al roep je de functie aan voordat hij gemaakt is.
 
-
-
 ## Closure
+Eerder werd al met scope gezegd dat inner functions wel toegang hebben tot variabelen in een function. Dit heet closure. Closure zorgt ervoor dat inner functions toegang hebben tot de variablen van outerfunctions. Hier onder een voorbeeld.
+
+function grootteFunction() {
+  const name = 'Test';
+  function kleineFunction() { 
+    alert(name); // 
+  }
+  kleineFunction();
+}
+grootteFunction();
+
+Hier zie je dat er een variabele wordt aangemaakt in de outer function genaamd 'grootteFunction'. Maar hij wordt gebruikt in de innerfunction genaamd 'kleineFunction'. 
+
+
+
+
 
 
 ## Bronnen
@@ -78,3 +92,4 @@ https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-mat
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
 https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/
 https://developer.mozilla.org/nl/docs/Glossary/Hoisting
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
