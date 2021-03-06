@@ -68,7 +68,7 @@ en als antwoord krijg je dan hallo. Maar dit hoort niet te werken want de variab
 Als antwoord krijg je nu hallo ook al roep je de functie aan voordat hij gemaakt is.
 
 ## Closure
-Eerder werd al met scope gezegd dat inner functions wel toegang hebben tot variabelen in een function. Dit heet closure. Closure zorgt ervoor dat inner functions toegang hebben tot de variablen van outerfunctions. Hier onder een voorbeeld.
+Eerder werd al met scope gezegd dat inner functions wel toegang hebben tot variabelen in een function. Dit heet closure. Closure zorgt ervoor dat inner functions toegang hebben tot de variablen van outerfunctions. Hier onder een voorbeeld van Lexical scoping.
 
 function grootteFunction() {
   const name = 'Test';
@@ -81,6 +81,20 @@ grootteFunction();
 
 Hier zie je dat er een variabele wordt aangemaakt in de outer function genaamd 'grootteFunction'. Maar hij wordt gebruikt in de innerfunction genaamd 'kleineFunction'. 
 
+### closure voorbeeld
+
+`function grootteFunction() {`
+  const name = 'Test';
+ function kleineFunction() {`
+    `alert(name);`
+  `}`
+  `return kleineFunction;`
+`}`
+
+`const grootteF  = grootteFunction();`
+`grootteF ()`
+
+Deze code zal precies hetzelfde werken als het voorbeeld hiervoor. Het verschil is dat de inner function 'kleineFunction' wordt geretourneerd uit de buitenste functie voordat deze wordt uitgevoerd.
 
 
 
