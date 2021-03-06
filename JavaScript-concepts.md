@@ -50,6 +50,24 @@ Dit is hoe het werkt in local. Hieronder is een voorbeeld hoe dit in zijn gang g
 `}`
 
 ## Hoisting
+Hoisting betekend in het nederlands letterlijk getakeld of omhoog gehesen. Dit is precies wat er gebeurd met hoisting in JavaScript. Hoisting is het gedrag in JavaScript waarbij declaraties naar het begin van een scope verplaatst worden. Dit betekent dat men een functie of een variabele kan gebruiken vooraleer ze gedeclareerd is. Met andere woorden: een functie of een variabele kan geclareerd worden nadat ze al is gebruikt.
+
+Hier een voorbeeld hoe dit werkt.
+
+`console.log(yo);`
+`const yo = "hallo"`
+
+en als antwoord krijg je dan hallo. Maar dit hoort niet te werken want de variabele staat onder de log dus hij is nog niet aangemaakt. Maar dat is dus wat hoisting doet. Het gebruikt te variabele voordat hij gedeclareerd is. Dit werkt ook met functions. Hieronder een voorbeeld hoe ditzelfde principe bij een function wordt toegepast.
+
+`yo(); `
+
+`function yo() {`
+  `console.log("hallo");`
+`}`
+
+Als antwoord krijg je nu hallo ook al roep je de functie aan voordat hij gemaakt is.
+
+
 
 ## Closure
 
@@ -59,3 +77,4 @@ https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-
 https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
 https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/
+https://developer.mozilla.org/nl/docs/Glossary/Hoisting
