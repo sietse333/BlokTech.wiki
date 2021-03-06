@@ -34,7 +34,7 @@ Scope heeft alles te maken met het zien van variabelen. In JavaScript gebeurd sc
 `// Code buiten de function kan yoMan NIET gebruiken`
 
 `function testFunctie() {`
-  `var yoMan = "yo";`
+  `const yoMan = "yo";`
 
  `// Code hier kan yoMan gebruiken`
 `}`
@@ -44,7 +44,7 @@ Dit is hoe het werkt in local. Hieronder is een voorbeeld hoe dit in zijn gang g
 `// Code buiten de function kan yoMan OOK gebruiken`
 
 `function testFunctie() {`
-  `var yoMan = "yo";`
+  `const yoMan = "yo";`
 
  `// Code hier kan yoMan gebruiken`
 `}`
