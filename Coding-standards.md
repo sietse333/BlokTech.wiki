@@ -46,13 +46,14 @@ naar
 const bar = document.getElementById('bar');
 ```
 
-**Ik heb de naam van mijn function verbeterd aangezien deze een beetje obscuur is al heb je niet eerder in dit bestand gewerkt. Ik heb de naam duidelijker gemaakt.**
+**Ik had nog wat onduidelijke code staan dus dat heb ik ook aangespast**
 ```
-function bar()
+const cursor = db.collection('likesdislikes').find().toArray(function (err, results) {
+console.log(results);
 ```
 naar
 ```
-function calculateBar()
+cursor = db.collection('likesdislikes').find().toArray(function (err, results) {
 ```
 
 **Ik heb de naam van mijn function verbeterd aangezien deze een beetje obscuur is al heb je niet eerder in dit bestand gewerkt. Ik heb de naam duidelijker gemaakt.**
