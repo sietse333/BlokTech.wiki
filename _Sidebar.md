@@ -22,5 +22,3 @@
 
 ## Meta 
 * [Feedback](https://github.com/sietse333/BlokTech/wiki/Feedback)
-* [Progress](https://github.com/sietse333/BlokTech/wiki/Progress)
-* [Resources](https://github.com/sietse333/BlokTech/wiki/Resources)
