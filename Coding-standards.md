@@ -28,6 +28,7 @@ Om ervoor te zorgen dat je netjes code schrijft en niet domme fouten maakt heb i
 ## Refractoring
 
 **Om de namen wat duidelijker te maken heb ik const percentage veranderd naar percentageLikes zodat mensen weten dat het over de like ratio gaat.**
+
 ```
 const percentageLikes = (likes / total) * 100;
 ```
@@ -38,6 +39,7 @@ const percentageLikes = (likes / total) * 100;
 
 
 **Om consistent te zijn heb ik de 'var' veranderd naar een 'const' aangezien ik overal const gebruik. Dit komt wat netter over voor de lezer.**
+
 ```
 var bar = document.getElementById('bar');
 ```
@@ -47,6 +49,7 @@ const bar = document.getElementById('bar');
 ```
 
 **Ik had nog wat onduidelijke code staan dus dat heb ik ook aangespast**
+
 ```
 const cursor = db.collection('likesdislikes').find().toArray(function (err, results) {
 console.log(results);
@@ -57,6 +60,7 @@ cursor = db.collection('likesdislikes').find().toArray(function (err, results) {
 ```
 
 **Ik heb de naam van mijn function verbeterd aangezien deze een beetje obscuur is al heb je niet eerder in dit bestand gewerkt. Ik heb de naam duidelijker gemaakt.**
+
 ```
 function bar()
 ```
@@ -66,6 +70,7 @@ function calculateBar()
 ```
 
 **Ik had nog wat dubbele code staan op een plek die ik weggehaald hebt.**
+
 ```
 let likes = 0,
         dislikes = 0;
