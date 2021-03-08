@@ -1,1 +1,1 @@
-s
+![stylepagina](https://github.com/sietse333/BlokTech/blob/main/Images/stylesheet.png)
