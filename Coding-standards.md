@@ -45,3 +45,21 @@ naar
 ```
 const bar = document.getElementById('bar');
 ```
+
+Ik heb de naam van mijn function verbeterd aangezien deze een beetje obscuur is al heb je niet eerder in dit bestand gewerkt. Ik heb de naam duidelijker gemaakt.
+```
+function bar()
+```
+naar
+```
+function calculateBar()
+```
+
+Ik heb de naam van mijn function verbeterd aangezien deze een beetje obscuur is al heb je niet eerder in dit bestand gewerkt. Ik heb de naam duidelijker gemaakt.
+```
+function bar()
+```
+naar
+```
+function calculateBar()
+```
