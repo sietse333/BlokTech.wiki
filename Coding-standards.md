@@ -37,7 +37,7 @@ const percentageLikes = (likes / total) * 100;
 ```
 
 
-**Om consistent te zijn heb ik de 'var' veranderd naar een 'const' aangezien ik overal const gebruik. Dit komt wat netter over voor de lezer.
+** Om consistent te zijn heb ik de 'var' veranderd naar een 'const' aangezien ik overal const gebruik. Dit komt wat netter over voor de lezer.
 ```
 var bar = document.getElementById('bar');
 ```
