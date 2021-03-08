@@ -8,9 +8,9 @@
 
 1.1.0: Readme geupdate:
 
-1.1.2: Website met server online gezet:
+1.1.1: Website met server online gezet:
 
-1.1.3: Database connectie gemaakt:
+1.1.2: Database connectie gemaakt:
 
 ## 1.2.0
 
