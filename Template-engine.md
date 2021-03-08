@@ -1,4 +1,9 @@
 
+# Wat is een template engine
+JavaScript template engines worden gebruikt bij het schrijven van grote js-clients of als template engine bij Javascript aan de serverzijde zoals Node.js waar ik het bijvoorbeeld voor gebruik. In plaats van de code rommelig te maken door HTML string concatenating gebruik je een template om de variabelen erin te plaatsen. Hieronder een voorbeeld hiervan:
+
+
+
 ## Handlebars
 Handlebars heeft wat mindere editor support. Je kan bijvoorbeeld mindersnel dingen zoals auto-complete,syntax highlighting of error checking hebben. De syntax is er heel simpel en leesbaar. 
 
@@ -9,3 +14,5 @@ Pug is heel open source en schijnt ook wel lekker te zijn. Maar mensen zeggen da
 
 ## EJS
 Ik heb EJS gekozen omdat het best simpel is in omgang. Het opzetten ging me best gemakkelijk af en de templates linken in je bestand is ook niet moeilijk. Je typt de code in <% blablabla %>
+
+https://stackoverflow.com/questions/9547028/what-is-a-template-engine
