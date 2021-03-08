@@ -27,7 +27,6 @@ const ding = {
 En wanneer je deze code zal runnen krijg je als antwoord 'ding'. Aangezien in de context van deze functie is dat waar this aan gelinked zal worden.
 
 
-
 ## Scope
 Scope heeft alles te maken met het zien van variabelen. In JavaScript gebeurd scope wanneer je functions gebruikt. Wanneer je bijvoorbeeld een const aanmaakt in een functie zal die const alleen zichtbaar zijn voor die functie en niet daar buiten. Maar wanneer je een functie in een functie hebt kunnen die de const wel zien en dit heet een Inscope. Functions kunnen variabelen zien die zijn gedeclared buiten hun en ze kunnen variabelen zien die zijn gedeclared in hun. Maar nooit degene die zijn gedeclared in andere functies. 
 ```
@@ -53,23 +52,23 @@ function testFunctie() {
 Hoisting betekend in het nederlands letterlijk getakeld of omhoog gehesen. Dit is precies wat er gebeurd met hoisting in JavaScript. Hoisting is het gedrag in JavaScript waarbij declaraties naar het begin van een scope verplaatst worden. Dit betekent dat men een functie of een variabele kan gebruiken vooraleer ze gedeclareerd is. Met andere woorden: een functie of een variabele kan geclareerd worden nadat ze al is gebruikt.
 
 Hier een voorbeeld hoe dit werkt.
-
-`console.log(yo);`
-`const yo = "hallo"`
-
+```
+console.log(yo);
+const yo = "hallo"
+```
 en als antwoord krijg je dan hallo. Maar dit hoort niet te werken want de variabele staat onder de log dus hij is nog niet aangemaakt. Maar dat is dus wat hoisting doet. Het gebruikt te variabele voordat hij gedeclareerd is. Dit werkt ook met functions. Hieronder een voorbeeld hoe ditzelfde principe bij een function wordt toegepast.
+```
+yo(); 
 
-`yo(); `
-
-`function yo() {`
-  `console.log("hallo");`
-`}`
-
+function yo() {
+  console.log("hallo");
+}
+```
 Als antwoord krijg je nu hallo ook al roep je de functie aan voordat hij gemaakt is.
 
 ## Closure
 Eerder werd al met scope gezegd dat inner functions wel toegang hebben tot variabelen in een function. Dit heet closure. Closure zorgt ervoor dat inner functions toegang hebben tot de variablen van outerfunctions. Hier onder een voorbeeld van Lexical scoping.
-
+```
 function grootteFunction() {
   const name = 'Test';
   function kleineFunction() { 
@@ -78,22 +77,22 @@ function grootteFunction() {
   kleineFunction();
 }
 grootteFunction();
-
+```
 Hier zie je dat er een variabele wordt aangemaakt in de outer function genaamd 'grootteFunction'. Maar hij wordt gebruikt in de innerfunction genaamd 'kleineFunction'. 
 
 ### closure voorbeeld
-
-`function grootteFunction() {`
+```
+function grootteFunction() {
   const name = 'Test';
- function kleineFunction() {`
-    `alert(name);`
-  `}`
-  `return kleineFunction;`
-`}`
+ function kleineFunction() {
+    alert(name);
+  }
+  return kleineFunction;
+}
 
-`const grootteF  = grootteFunction();`
-`grootteF ()`
-
+const grootteF  = grootteFunction();
+grootteF ()
+```
 Deze code zal precies hetzelfde werken als het voorbeeld hiervoor. Het verschil is dat de inner function 'kleineFunction' wordt geretourneerd uit de buitenste functie voordat deze wordt uitgevoerd.
 
 
