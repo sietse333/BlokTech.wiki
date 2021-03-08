@@ -24,3 +24,14 @@ Om ervoor te zorgen dat je netjes code schrijft en niet domme fouten maakt heb i
 -Kleine letters declerations
 
 -Of overal ; aan het einde of nergens
+
+## Refractoring
+
+Om de namen wat duidelijker te maken heb ik const percentage veranderd naar percentageLikes zodat mensen weten dat het over de like ratio gaat.
+```
+const percentageLikes = (likes / total) * 100;
+```
+naar
+```
+const percentageLikes = (likes / total) * 100;
+```
