@@ -63,3 +63,19 @@ naar
 ```
 function calculateBar()
 ```
+
+Ik had nog wat dubbele code staan op een plek die ik weggehaald hebt.
+```
+let likes = 0,
+        dislikes = 0;
+        const total = likes + dislikes;
+
+ const total = likes + dislikes;
+```
+naar
+```
+let likes = 0,
+        dislikes = 0;
+
+ const total = likes + dislikes;
+```
