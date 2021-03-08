@@ -5,9 +5,6 @@ Linters zijn tools die je code analyseren en vervolgens zeggen of er fouten, bug
 * Het werd in de les aangeraden
 * Er is online veel over te vinden
 
-
-
-
 ![linter](https://github.com/sietse333/BlokTech/blob/main/Images/lint.png)
 
 ![linterror](https://github.com/sietse333/BlokTech/blob/main/Images/lintererror.png)
