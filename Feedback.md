@@ -1,9 +1,26 @@
 Bij de balk disclaimer doen waar de likes/dislikes voor staan,
 Meer het concept laten zien. en laten weten waar je bent
 
+Hey Sietse,
+Super dat je feature nu werkt, nog een paar dingetje op de kwaliteit van je repo nog beter te maken:
+
+
+
+## Week 4 BE
+De Node_modules staan nog in je repo D: , hier staat uitgelegd hoe je dat kunt oplossen: stackoverflow.com/questions/50675829/remove-node-modules-from-git-in-vscode
+Je code is al redelijk consistent en netjes al zie ik soms nog wel wat veel lege regels tussen code regels
+Je zou dit deel kunnen vervangen met echte data uit je database en dan met een EJS for/forEach in laden
+https://github.com/sietse333/BlokTech/blob/main/views/Pages/home.ejs#L17-L66
+De backend folder binnen je repo lijkt niet meer gebruikt
+Vergeet niet je wiki nog wat aan te dikken, sommige dingen zijn erg kort beschreven zoals de keuze voor EJS
+Verder ben je goed op weg, zet hem op!
+
+## Week 3 BE
+Hey Sietse,
+
+Goed bezig man. Let even op onnodige variabelen en spacing van je code. Je hebt veel lege regels in je code die niet echt nodig zijn. Verder ben je lekker man, ga vooral zo door en blijf vooral ook vragen stellen. Ik merk dat dat je zeker goed doet.
 
 ## Week 2 BE
-
 Hey Sietse,
 
 Heb je goed onderzoek gedaan naar welke templating engines er zijn, en gekeken welke jou het beste ligt? Ik zie hier niets van terug in je wiki.
