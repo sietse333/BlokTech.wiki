@@ -17,12 +17,12 @@ Context is gerelateerd aan objecten. Het verwijst naar het object waartoe een fu
  
 Als je bijvoorbeeld binnen een functie zegt: "this.wheeltype", verwijs je naar de eigenschap "wheeltype", die behoort tot het object waartoe die functie behoort. Als het object "rim" een methode heeft die "bar" wordt genoemd en het vervolgens "This" wordt gebruikt in "bar", verwijst het naar "rim". Als de functie "bar" is uitgevoerd in het globale bereik, verwijst "This" naar het windowobject. Aangezien het windowobject het startpunt is van alle code.
 
-```const ding = {```
-  ```naam = 'ding',````
-  ````sayName : function(){````
-    ````alert(this.name);````
-  ````}````
-````}````
+```const ding = {
+  naam = 'ding',
+  sayName : function(){
+    alert(this.name);
+  }
+}```
 
 En wanneer je deze code zal runnen krijg je als antwoord 'ding'. Aangezien in de context van deze functie is dat waar this aan gelinked zal worden.
 
