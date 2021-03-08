@@ -17,3 +17,5 @@ Wanneer ik de app gebruik wil ik mensen kunnen filteren zodat ik niet met vervel
 
 Wanneer ik de app gebruik wil ik mensen liken of disliken na het spelen zodat ik voorkom dat mensen met vervelende personen moeten gamen.
 
+Ik heb deze job story gekozen omdat ik uit ervaring weet dat mensen sneller zich niet gedragen online dan in het echt. Daarom vind ik het cruciaal dat de "rotte appels" er uitgefilterd worden.
+
