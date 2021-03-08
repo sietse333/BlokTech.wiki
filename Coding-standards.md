@@ -27,7 +27,7 @@ Om ervoor te zorgen dat je netjes code schrijft en niet domme fouten maakt heb i
 
 ## Refractoring
 
-**Om de namen wat duidelijker te maken heb ik const percentage veranderd naar percentageLikes zodat mensen weten dat het over de like ratio gaat.
+**Om de namen wat duidelijker te maken heb ik const percentage veranderd naar percentageLikes zodat mensen weten dat het over de like ratio gaat.**
 ```
 const percentageLikes = (likes / total) * 100;
 ```
@@ -37,7 +37,7 @@ const percentageLikes = (likes / total) * 100;
 ```
 
 
-** Om consistent te zijn heb ik de 'var' veranderd naar een 'const' aangezien ik overal const gebruik. Dit komt wat netter over voor de lezer.
+**Om consistent te zijn heb ik de 'var' veranderd naar een 'const' aangezien ik overal const gebruik. Dit komt wat netter over voor de lezer.**
 ```
 var bar = document.getElementById('bar');
 ```
@@ -46,7 +46,7 @@ naar
 const bar = document.getElementById('bar');
 ```
 
-**Ik heb de naam van mijn function verbeterd aangezien deze een beetje obscuur is al heb je niet eerder in dit bestand gewerkt. Ik heb de naam duidelijker gemaakt.
+**Ik heb de naam van mijn function verbeterd aangezien deze een beetje obscuur is al heb je niet eerder in dit bestand gewerkt. Ik heb de naam duidelijker gemaakt.**
 ```
 function bar()
 ```
@@ -55,7 +55,7 @@ naar
 function calculateBar()
 ```
 
-**Ik heb de naam van mijn function verbeterd aangezien deze een beetje obscuur is al heb je niet eerder in dit bestand gewerkt. Ik heb de naam duidelijker gemaakt.
+**Ik heb de naam van mijn function verbeterd aangezien deze een beetje obscuur is al heb je niet eerder in dit bestand gewerkt. Ik heb de naam duidelijker gemaakt.**
 ```
 function bar()
 ```
