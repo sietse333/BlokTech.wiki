@@ -13,6 +13,7 @@
 * [Coding standards](https://github.com/sietse333/BlokTech/wiki/Coding-standards)
 * [Linters](https://github.com/sietse333/BlokTech/wiki/Linters)
 * [Deployment](https://github.com/sietse333/BlokTech/wiki/Deployment)
+* [Git strategies](https://github.com/sietse333/BlokTech/wiki/Git-strategies)
 ## Server-side
 * [Templating engine](https://github.com/sietse333/BlokTech/wiki/Template-engine)
 * [Database structure](https://github.com/sietse333/BlokTech/wiki/Database-structure)
