@@ -2,7 +2,6 @@
 # Wat is een template engine
 JavaScript template engines worden gebruikt bij het schrijven van grote js-clients of als template engine bij Javascript aan de serverzijde zoals Node.js waar ik het bijvoorbeeld voor gebruik. In plaats van de code rommelig te maken door HTML string concatenating gebruik je een template om de variabelen erin te plaatsen. Hieronder een voorbeeld hiervan:
 ```
-//pseudo code
 <table>
  <tr>
    for each variable data in foo
