@@ -61,10 +61,12 @@ In de HTML maak ik er vervolgens zo gebruik van:
 <div id="bar" data-likesendislikes="<%=likesendislikes%>">
 ```
 
-https://stackoverflow.com/questions/9547028/what-is-a-template-engine
+## Bronnen
 
-https://handlebarsjs.com/contributing/interactive-examples.html#creating-examples
+What is a template engine? (z.d.). Stack Overflow. Geraadpleegd op 9 maart 2021, van https://stackoverflow.com/questions/9547028/what-is-a-template-engine
 
-https://pugjs.org/api/getting-started.html
+Creating interactive examples | Handlebars. (z.d.). handebars. Geraadpleegd op 9 maart 2021, van https://handlebarsjs.com/contributing/interactive-examples.html#creating-examples
 
-https://ejs.co/
+Getting Started – Pug. (z.d.). pug. Geraadpleegd op 9 maart 2021, van https://pugjs.org/api/getting-started.html
+
+EJS -- Embedded JavaScript templates. (z.d.). ejs. Geraadpleegd op 9 maart 2021, van https://ejs.co/
