@@ -43,6 +43,25 @@ console.log(compiledFunction({
 ```
 
 ## EJS
-Ik heb EJS gekozen omdat het best simpel is in omgang. Het opzetten ging me best gemakkelijk af en de templates linken in je bestand is ook niet moeilijk. Je typt de code in <% blablabla %>
+Ik heb EJS gekozen omdat het best simpel is in omgang. Het opzetten ging me best gemakkelijk af en de templates linken in je bestand is ook niet moeilijk. Hier is hoe ik het heb gedaan in mijn code:
+
+Eerst laten we EJS weten dat ik express gebruik:
+```
+      app.set('view engine', 'ejs');
+      app.set('views', path.join(__dirname, 'views'));
+```
+Hier render ik mijn main pagina van mijn website:
+```
+ app.get('/', (req, res) => {
+        res.render('pages/home.ejs')
+      })
+```
+In de HTML maak ik er vervolgens zo gebruik van:
+```
+<div id="bar" data-likesendislikes="<%=likesendislikes%>">
+```
 
 https://stackoverflow.com/questions/9547028/what-is-a-template-engine
+https://handlebarsjs.com/contributing/interactive-examples.html#creating-examples
+https://pugjs.org/api/getting-started.html
+https://ejs.co/
