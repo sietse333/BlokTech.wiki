@@ -19,7 +19,6 @@
 * [Database structure](https://github.com/sietse333/BlokTech/wiki/Database-structure)
 ## Client-side
 * [JavaScript concepts](https://github.com/sietse333/BlokTech/wiki/JavaScript-concepts)
-* [Component](https://github.com/sietse333/BlokTech/wiki/Component)
 
 ## Meta 
 * [Feedback](https://github.com/sietse333/BlokTech/wiki/Feedback)
