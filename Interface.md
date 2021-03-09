@@ -5,7 +5,7 @@ Vervolgens ben ik dit uiteraard meer gaan uitwerken. Ik heb een homescreen gemaa
 
 ![wireframes](https://github.com/sietse333/BlokTech/blob/main/Images/wireframen.png)
 
-Hier ook met annotaties wat ik waar heb gebruikt
+
 
 ![website 1](https://github.com/sietse333/BlokTech/blob/main/Images/voorbeeldsite1.png))
 ![website 2](https://github.com/sietse333/BlokTech/blob/main/Images/voorbeeldsite2.png)
