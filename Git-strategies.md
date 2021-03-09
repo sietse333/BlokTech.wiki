@@ -10,7 +10,7 @@
 
 ## Mijn git strategie
 
-Wanneer ik klaar ben met een sessie of al heb ik net iets gemaakt dat ik gelijk in github wil hebben ga ik het pushen. Dit doe ik via Bash. Ik begin met ```git add .``` om me bestanden te adden. vervolgens doe ik ```git commit -m"bericht"``` om het klaar te zetten om te versturen. Ik probeer bij de message om ervoor te zorgen dat het begrijpelijk is voor al kijk ik er later weer op terug. en als laatste doe ik ```git push``` om het te versturen naar mijn database.
+Wanneer ik klaar ben met een sessie of al heb ik net iets gemaakt dat ik gelijk in github wil hebben ga ik het pushen. Dit doe ik via Bash. Ik begin met ```git add .``` om me bestanden te adden. vervolgens doe ik ```git commit -m "bericht"``` om het klaar te zetten om te versturen. Ik probeer bij de message om ervoor te zorgen dat het begrijpelijk is voor al kijk ik er later weer op terug. en als laatste doe ik ```git push``` om het te versturen naar mijn database.
 
 ## Bronnen
 
