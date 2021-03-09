@@ -95,14 +95,16 @@ grootteF ()
 ```
 Deze code zal precies hetzelfde werken als het voorbeeld hiervoor. Het verschil is dat de inner function 'kleineFunction' wordt geretourneerd uit de buitenste functie voordat deze wordt uitgevoerd.
 
-
-
-
-
 ## Bronnen
-https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
-https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
-https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
-https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/
-https://developer.mozilla.org/nl/docs/Glossary/Hoisting
-https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+
+Progressive Enhancement: What It Is, And How To Use It? (z.d.). Smashing Magazine. Geraadpleegd op 9 maart 2021, van https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+
+What is Progressive Enhancement, and why it matters. (z.d.). freeCodeCamp.org. Geraadpleegd op 9 maart 2021, van https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
+
+this - JavaScript | MDN. (z.d.). mozilla. Geraadpleegd op 9 maart 2021, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
+
+What is the difference between scope and context in JavaScript. (z.d.). Kevin Chisholm - Blog. Geraadpleegd op 9 maart 2021, van https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/
+
+Hoisting - Woordenlijst | MDN. (z.d.). mozilla. Geraadpleegd op 9 maart 2021, van https://developer.mozilla.org/nl/docs/Glossary/Hoisting
+
+Closures - JavaScript | MDN. (z.d.). mozilla. Geraadpleegd op 9 maart 2021, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
