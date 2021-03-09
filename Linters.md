@@ -13,6 +13,8 @@ Na dit te accepteren en wat rules in te stellen werkten het allemaal perfect. Je
 
 ![linterror](https://github.com/sietse333/BlokTech/blob/main/Images/lintererror.png)
 
+## Bronnen
+
 https://www.youtube.com/watch?v=qhuFviJn-es
 
 lintingtools. (z.d.). codeguru. Geraadpleegd op 9 maart 2021, van https://www.codeguru.com/tools/the-top-five-javascript-linting-tools.html
