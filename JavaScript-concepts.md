@@ -29,24 +29,33 @@ En wanneer je deze code zal runnen krijg je als antwoord 'ding'. Aangezien in de
 
 ## Scope
 Scope heeft alles te maken met het zien van variabelen. In JavaScript gebeurd scope wanneer je functions gebruikt. Wanneer je bijvoorbeeld een const aanmaakt in een functie zal die const alleen zichtbaar zijn voor die functie en niet daar buiten. Maar wanneer je een functie in een functie hebt kunnen die de const wel zien en dit heet een Inscope. Functions kunnen variabelen zien die zijn gedeclared buiten hun en ze kunnen variabelen zien die zijn gedeclared in hun. Maar nooit degene die zijn gedeclared in andere functies. 
+
+Je hebt twee verschillende soorten scopes in Javascript:
+
+* Global scope
+* Local scope
+
+**Global scope**
+
+```
+// Code buiten de function kan yoMan OOK gebruiken
+
+const TEST = "yo";
+
+function testFunctie() {
+ // Code hier kan TEST gebruiken
+}
+```
+**Local scope**
+
 ```
 // Code buiten de function kan yoMan NIET gebruiken`
 
 function testFunctie() {
-  const yoMan = "yo";
-
- // Code hier kan yoMan gebruiken`
+  const TEST = "yo";
+// Code hier kan TEST gebruiken
 }
-```
-Dit is hoe het werkt in local. Hieronder is een voorbeeld hoe dit in zijn gang gaat in global.
-```
-// Code buiten de function kan yoMan OOK gebruiken`
-
-function testFunctie() {
-  const yoMan = "yo";
-
- // Code hier kan yoMan gebruiken
-}
+ // Code hier kan niet TEST gebruiken
 ```
 ## Hoisting
 Hoisting betekend in het nederlands letterlijk getakeld of omhoog gehesen. Dit is precies wat er gebeurd met hoisting in JavaScript. Hoisting is het gedrag in JavaScript waarbij declaraties naar het begin van een scope verplaatst worden. Dit betekent dat men een functie of een variabele kan gebruiken vooraleer ze gedeclareerd is. Met andere woorden: een functie of een variabele kan geclareerd worden nadat ze al is gebruikt.
