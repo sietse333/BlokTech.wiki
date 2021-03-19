@@ -49,8 +49,6 @@ function testFunctie() {
 **Local scope**
 
 ```
-// Code buiten de function kan yoMan NIET gebruiken`
-
 function testFunctie() {
   const TEST = "yo";
 // Code hier kan TEST gebruiken
