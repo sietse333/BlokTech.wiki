@@ -38,13 +38,13 @@ Je hebt twee verschillende soorten scopes in Javascript:
 **Global scope**
 
 ```
-// Code buiten de function kan yoMan OOK gebruiken
-
 const TEST = "yo";
 
 function testFunctie() {
  // Code hier kan TEST gebruiken
 }
+
+// Code buiten de function kan yoMan OOK gebruiken
 ```
 **Local scope**
 
