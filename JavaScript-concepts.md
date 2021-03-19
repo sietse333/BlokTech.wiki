@@ -44,7 +44,7 @@ function testFunctie() {
  // Code hier kan TEST gebruiken
 }
 
-// Code buiten de function kan yoMan OOK gebruiken
+// Code hier kan ook TEST gebruiken
 ```
 **Local scope**
 
