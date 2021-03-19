@@ -51,9 +51,9 @@ function testFunctie() {
 ```
 function testFunctie() {
   const TEST = "yo";
-// Code hier kan TEST gebruiken
+  // Code hier kan TEST gebruiken
 }
- // Code hier kan niet TEST gebruiken
+  // Code hier kan niet TEST gebruiken
 ```
 ## Hoisting
 Hoisting betekend in het nederlands letterlijk getakeld of omhoog gehesen. Dit is precies wat er gebeurd met hoisting in JavaScript. Hoisting is het gedrag in JavaScript waarbij declaraties naar het begin van een scope verplaatst worden. Dit betekent dat men een functie of een variabele kan gebruiken vooraleer ze gedeclareerd is. Met andere woorden: een functie of een variabele kan geclareerd worden nadat ze al is gebruikt.
